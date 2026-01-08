@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SS&C Battea Overview</title>
+
+<style>
+/* Base Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+h1, h2, h3 {
+  color: #003366;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 20px auto;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  border-bottom: 2px solid #003366;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  cursor: pointer;
+}
+
+.tab {
+  padding: 12px 20px;
+  background: #e6ecf2;
+  margin-right: 5px;
+  border-radius: 5px 5px 0 0;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.tab.active {
+  background: #003366;
+  color: #fff;
+}
+
+/* Tab Content */
+.tab-content {
+  display: none;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* Sections */
+.section {
+  padding: 15px 0;
+}
+
+.section-title {
+  background-color: #e6f0ff;
+  padding: 10px 15px;
+  border-left: 5px solid #003366;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+ul {
+  margin: 10px 0 20px 20px;
+}
+
+hr {
+  border: none;
+  border-top: 2px solid #003366;
+  margin: 20px 0;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  table-layout: fixed;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+  word-wrap: break-word;
+}
+
+th {
+  background-color: #003366;
+  color: #fff;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .tabs {
+    flex-direction: column;
+  }
+
+  .tab {
+    margin-bottom: 5px;
+  }
+
+  th, td {
+    font-size: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<h1>SS&C Battea Overview</h1>
+
+<div class="container">
+
+  <!-- Tabs -->
+  <div class="tabs">
+    <div class="tab active" data-tab="fit">Prospect Qualification</div>
+    <div class="tab" data-tab="competitors">Competitors</div>
+  </div>
+
+  <!-- FIT TAB -->
+  <div id="fit" class="tab-content active">
+
+    <!-- Intro -->
+    <div class="section">
+      <p><strong>Welcome to the SS&C Battea competitor and market analysis page!</strong></p>
+
+      <p>
+        This page is dedicated to help you better understand if your prospects or clients would be a good fit for the service,
+        who is a competitor in the market, and what questions you might expect prior to booking a meeting with a dedicated Battea representative.
+      </p>
+
+      <p>
+        <strong>
+          Most importantly, before introducing SS&C Battea to your prospect or client,
+          please reach out to a dedicated Battea sales representative to qualify prospects
+          and research any active case eligibility you can discuss in a meeting.
+        </strong>
+      </p>
+    </div>
+
+    <!-- Who is a Good Fit -->
+    <div class="section">
+      <h2 class="section-title">Who is a Good Fit for SS&C Battea</h2>
+
+      <p>
+        There are many types of products and strategies that have historically and currently been involved
+        in securities class action and antitrust cases. The most common include:
+      </p>
+
+      <ul>
+        <li>Public Equities (most commonly US Equities)</li>
+        <li>Credit / Fixed Income</li>
+        <li>Futures / Options / Other</li>
+        <li>Global Macro</li>
+        <li>Interest Rate Derivatives and Swaps</li>
+        <li>FX</li>
+        <li>Commodities</li>
+      </ul>
+
+      <p>
+        If your client or prospect trades any of the products above, contact a dedicated Battea sales representative
+        to confirm potential eligibility for the services before introduction.
+      </p>
+
+      <p>
+        To help you directly understand if your client or prospect might be a good fit for the service,
+        use the decision tree to qualify your prospect.
+      </p>
+    </div>
+
+    <hr>
+
+    <!-- Section: Common Objections -->
+    <div class="section">
+      <h2 class="section-title">Common Objections and Rebuttals</h2>
+      <p>Below are common questions your prospect or client might ask prior to booking a meeting with a dedicated Battea sales representative.</p>
+      <p>Always ask a Battea sales representative to join a call when introducing the services as their expertise and prior research will be key to winning conversions and new clients.</p>
+
+      <table class="objections">
+        <tr>
+          <th>Objection</th>
+          <th>Rebuttal</th>
+        </tr>
+        <tr>
+          <td>We already have a vendor in place</td>
+          <td>When we dissect existing processes in place for many of our prospects, we often discover gaps and grey areas in service coverage that result in money being left on the table.<br><br>
+          SS&C Battea provides true end-to-end recovery services, ensuring clients reclaim 100% of their eligible funds across all global jurisdictions—unlike most vendors who commonly stop at initial filing and miss critical steps like document requests, RL calculations, and complex case submissions.</td>
+        </tr>
+        <tr>
+          <td>We don’t want to legally participate in class action cases</td>
+          <td>SS&C Battea isn’t a legal firm – we specialize exclusively in post litigation recoveries. All our filings are done anonymously in NAM jurisdictions and don’t require participation in the litigation.</td>
+        </tr>
+        <tr>
+          <td>What makes you different from everyone else in the market</td>
+          <td>SS&C Battea delivers unmatched, end-to-end services to ensure you receive 100% of entitled recoveries across all global jurisdictions and products. Unlike others who stop at initial filing, we handle every step—including document requests, RL calculations, and specialize in complex antitrust cases—so no recovery is left behind.</td>
+        </tr>
+        <tr>
+          <td>Our vendor covers all cases globally</td>
+          <td>Have you vetted your vendor’s expertise and rejection rates in global class actions? Many claim “global coverage” but lack the expertise to handle complex cases like antitrust and FX. SS&C Battea has proven success, representing 48% of the market share in major settlements—including ISDAfix, US FX Benchmark, and LIBOR—totalling over $4.47 billion.</td>
+        </tr>
+        <tr>
+          <td>We are very satisfied with our current service provider</td>
+          <td>Have you verified your recoveries to be 100% accurate? Many vendors in the market don’t confirm this with their clients, leaving additional recoveries unclaimed.</td>
+        </tr>
+        <tr>
+          <td>What are your rejection rates</td>
+          <td>SS&C Battea has a rejection rate of 0.0001% and offers full transparency to any filing rejections. Most in the market have a rejection rate of 8–12% and aren’t transparent, leaving clients unaware of money they should have received.</td>
+        </tr>
+        <tr>
+          <td>We don’t want to provide the necessary data</td>
+          <td>Trading data is required to submit filings and recover funds. SS&C Battea practices the highest level of data security through SFTP transfer and protection to keep your data safe.</td>
+        </tr>
+      </table>
+    </div>
+
+    <hr>
+
+    <!-- Key Stakeholders -->
+    <div class="section">
+      <h2 class="section-title">Key Stakeholders and Contacts</h2>
+
+      <p>
+        Please contact the following Battea team members based in the appropriate region to help qualify prospects,
+        introduce the services, or answer any questions.
+      </p>
+
+      <ul>
+        <li>Michael McCreesh – Managing Director, Head of Battea</li>
+        <li>Ethan Mills – Associate Manager, EMEA and APAC Sales</li>
+        <li>Bob Donahoe – Managing Director, Head of NAM Sales</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Competitors Tab -->
+  <div id="competitors" class="tab-content">
+    <h2>Competitors To Be Aware Of In The Market</h2>
+
+    <h3>Direct Competitors</h3>
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Founded</th>
+        <th>Headquarters</th>
+        <th>Ownership</th>
+        <th>Employees (Est)</th>
+        <th>Revenue / Recoveries</th>
+        <th>Global Offices</th>
+      </tr>
+      <tr>
+        <td>Financial Recovery Technologies (FRT)</td>
+        <td>2012</td>
+        <td>Medford, MA, USA</td>
+        <td>Privately Held</td>
+        <td>101-250</td>
+        <td>Over $3.5B recoveries</td>
+        <td>6 global locations</td>
+      </tr>
+      <tr>
+        <td>Institutional Shareholder Services (ISS)</td>
+        <td>1985</td>
+        <td>Rockville, MD, USA</td>
+        <td>Majority Deutsche Börse, Minority Management</td>
+        <td>3,200</td>
+        <td>Not publicly disclosed</td>
+        <td>25 locations across 15 countries</td>
+      </tr>
+      <tr>
+        <td>Chicago Clearing Corp (CCC)</td>
+        <td>1993</td>
+        <td>Chicago, IL, USA</td>
+        <td>Privately Held</td>
+        <td>20-33</td>
+        <td>$3B recoveries, 20M+ claims</td>
+        <td>Chicago HQ</td>
+      </tr>
+      <tr>
+        <td>Broadridge</td>
+        <td>2007</td>
+        <td>Lake Success, NY, USA</td>
+        <td>Publicly traded (NYSE: BR)</td>
+        <td>14,600</td>
+        <td>$6.507B (FY 2024)</td>
+        <td>20+ countries</td>
+      </tr>
+    </table>
+
+    <h3>Custodians</h3>
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Founded</th>
+        <th>Headquarters</th>
+        <th>Ownership</th>
+        <th>Employees (Est)</th>
+        <th>Revenue / Assets</th>
+        <th>Global Offices</th>
+      </tr>
+      <tr>
+        <td>CACEIS</td>
+        <td>2003</td>
+        <td>Montrouge, France</td>
+        <td>Subsidiary of Crédit Agricole S.A. (Santander stake)</td>
+        <td>7,000</td>
+        <td>€4T under custody, €2.2T AUA</td>
+        <td>Europe, Americas, Asia</td>
+      </tr>
+      <tr>
+        <td>Northern Trust</td>
+        <td>1889</td>
+        <td>Chicago, IL, USA</td>
+        <td>Public (NASDAQ: NTRS)</td>
+        <td>35,000</td>
+        <td>$6.59B</td>
+        <td>20+ international locations</td>
+      </tr>
+      <tr>
+        <td>State Street</td>
+        <td>-</td>
+        <td>-</td>
+        <td>Outsources to FRT</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+      </tr>
+      <tr>
+        <td>US Bank</td>
+        <td>-</td>
+        <td>-</td>
+        <td>Outsources to FRT</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+      </tr>
+    </table>
+
+    <h3>Legal Firms</h3>
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Founded</th>
+        <th>Headquarters</th>
+        <th>Ownership</th>
+        <th>Employees (Est)</th>
+        <th>Revenue</th>
+        <th>Global Offices</th>
+      </tr>
+      <tr>
+        <td>Kessler Topaz Meltzer & Check</td>
+        <td>1987</td>
+        <td>Radnor, PA, USA</td>
+        <td>Private</td>
+        <td>211</td>
+        <td>$67.2M</td>
+        <td>Radnor, PA & San Francisco, CA</td>
+      </tr>
+      <tr>
+        <td>Pomerantz Law Firm</td>
+        <td>1936</td>
+        <td>New York, USA</td>
+        <td>Private</td>
+        <td>90</td>
+        <td>Undisclosed</td>
+        <td>NY, London, Paris, Tel Aviv</td>
+      </tr>
+      <tr>
+        <td>DRRT</td>
+        <td>2004</td>
+        <td>Miami, FL, USA</td>
+        <td>Private</td>
+        <td>43</td>
+        <td>$6.7M</td>
+        <td>Miami, Frankfurt, Paris, London</td>
+      </tr>
+    </table>
+
+  </div>
+
+</div>
+
+<!-- Tabs Script -->
+<script>
+const tabs = document.querySelectorAll('.tab');
+const contents = document.querySelectorAll('.tab-content');
+
+tabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    tabs.forEach(t => t.classList.remove('active'));
+    contents.forEach(c => c.classList.remove('active'));
+    tab.classList.add('active');
+    document.getElementById(tab.dataset.tab).classList.add('active');
+  });
+});
+</script>
+
+</body>
+</html>
